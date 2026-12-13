@@ -5,5 +5,5 @@ rust-version.workspace = true
 edition = "2021"
 
 [dependencies]
-thiserror = "2"
-serde     = { version = "1", features = ["derive"] }
+thiserror = "2.0.21"
+serde     = { version = "1.0.230", features = ["derive"] }

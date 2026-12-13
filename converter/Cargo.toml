@@ -6,4 +6,4 @@ edition = "2021"
 
 [dependencies]
 parser               = { path = "../parser" }
-unicode-segmentation = "1"
+unicode-segmentation = "1.14.0"
