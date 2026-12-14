@@ -11,10 +11,10 @@ http    = ["rmcp/transport-streamable-http-server", "tokio/net", "tokio/signal",
 
 [dependencies]
 service    = { path = "../service" }
-rmcp       = { version = "3.1" }
-serde      = { version = "1", features = ["derive"] }
-serde_json = "1"
-tokio      = { version = "1", features = ["rt", "macros"] }
-axum                = { version = "0.8", optional = true }
-tracing             = "0.1"
-tracing-subscriber  = { version = "0.3", features = ["env-filter"] }
+rmcp       = { version = "3.13.0" }
+serde      = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio      = { version = "1.54.2", features = ["rt", "macros"] }
+axum                = { version = "0.8.9", optional = true }
+tracing             = "0.1.44"
+tracing-subscriber  = { version = "0.3.23", features = ["env-filter"] }
